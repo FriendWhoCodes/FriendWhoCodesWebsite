@@ -24,8 +24,7 @@ export default function HoldYourHorsesPage() {
         your fingers. Put a finger on every horse and don&rsquo;t let one get away. You only have so many fingers.
       </P>
       <P>
-        It is coming soon to Google Play and the App Store. Neither store page is public yet, so there are no store
-        links here for now.
+        Coming soon to Google Play and the App Store.
       </P>
 
       <H2>Modes</H2>
