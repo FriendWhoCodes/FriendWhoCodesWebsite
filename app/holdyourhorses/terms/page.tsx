@@ -38,11 +38,12 @@ export default function HoldYourHorsesTermsPage() {
 
       <H2>Purchases</H2>
       <P>
-        The game is free to play with ads. &ldquo;No Ads&rdquo; and &ldquo;Pro&rdquo; are optional in-app purchases.
-        They are one-time, non-consumable purchases, not subscriptions. They are made through Google Play or the App
+        The game is free to play with ads. Carrot packs, &ldquo;No Ads&rdquo; and &ldquo;Pro&rdquo; are optional in-app
+        purchases, not subscriptions. Carrots are a consumable in-game currency; &ldquo;No Ads&rdquo; and
+        &ldquo;Pro&rdquo; are one-time purchases. They are made through Google Play or the App
         Store, under that store&rsquo;s own rules, and refunds are handled under the store&rsquo;s refund policy, not by
         us. If you get a new device, use &ldquo;Restore purchases&rdquo; in the game&rsquo;s Shop, signed in to the same
-        store account, to get your purchases back.
+        store account, to get your &ldquo;No Ads&rdquo; and &ldquo;Pro&rdquo; purchases back.
       </P>
 
       <H2>Ads</H2>
