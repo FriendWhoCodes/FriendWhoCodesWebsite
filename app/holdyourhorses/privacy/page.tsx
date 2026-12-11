@@ -132,8 +132,8 @@ export default function HoldYourHorsesPrivacyPage() {
       <H2>Contact</H2>
       <P>
         Questions about this policy:{" "}
-        <a className="underline" href="mailto:aloks1701@gmail.com">
-          aloks1701@gmail.com
+        <a className="underline" href="mailto:hunkwhocodes@gmail.com">
+          hunkwhocodes@gmail.com
         </a>
       </P>
 
