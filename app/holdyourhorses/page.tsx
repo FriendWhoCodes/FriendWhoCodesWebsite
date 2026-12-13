@@ -17,14 +17,17 @@ export const metadata: Metadata = {
 
 export default function HoldYourHorsesPage() {
   return (
-    <main className="max-w-3xl mx-auto px-6 py-16">
+    <article className="max-w-3xl mx-auto px-6 py-10">
+      <HyhNav current="" />
       <H1>Hold Your Horses</H1>
       <P>
         Hold Your Horses is a multitouch party game. The horses are all trying to bolt, and you hold them down with
         your fingers. Put a finger on every horse and don&rsquo;t let one get away. You only have so many fingers.
       </P>
       <P>
-        Coming soon to Google Play and the App Store.
+        Coming soon to Google Play and the App Store. Recommended for ages <strong>13 and up</strong>.
+        {" "}Read the <a className="underline underline-offset-4" href="/holdyourhorses/age">age guide</a> for
+        details about the game, ads and purchases.
       </P>
 
       <H2>Modes</H2>
@@ -46,8 +49,8 @@ export default function HoldYourHorsesPage() {
       <H2 id="support">Support</H2>
       <P>
         Questions, problems or feedback about the game:{" "}
-        <a className="underline" href="mailto:hunkwhocodes@gmail.com">
-          hunkwhocodes@gmail.com
+        <a className="underline" href="mailto:support@friendwhocodes.com">
+          support@friendwhocodes.com
         </a>
       </P>
 
@@ -56,6 +59,12 @@ export default function HoldYourHorsesPage() {
         &ldquo;No Ads&rdquo; and &ldquo;Pro&rdquo; are one-time purchases tied to your Google Play or Apple account, so
         you don&rsquo;t pay again. On the new phone, sign in with the same Google Play or Apple account, open the
         game&rsquo;s Shop and tap &ldquo;Restore purchases&rdquo;. If something is still missing, email us.
+      </P>
+
+      <H3>Can I restore Carrots?</H3>
+      <P>
+        Restore purchases brings back No Ads and Pro on the same store account. It cannot recover completed Carrot
+        packs or your previous balance. If a purchase did not arrive, contact support before buying again.
       </P>
 
       <H3>How do I turn off personalised ads?</H3>
@@ -75,8 +84,6 @@ export default function HoldYourHorsesPage() {
         Email us at the address above. Tell us what you were doing, which phone and system version you have, and what
         went wrong. A screenshot helps if you can.
       </P>
-
-      <HyhNav />
-    </main>
+    </article>
   );
 }

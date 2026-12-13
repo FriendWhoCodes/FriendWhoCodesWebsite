@@ -4,7 +4,7 @@ import { getAllPosts } from "@/lib/blog";
 const BASE = "https://friendwhocodes.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticRoutes = ["", "/about", "/work", "/blog", "/contact", "/holdyourhorses", "/holdyourhorses/privacy", "/holdyourhorses/terms"].map(
+  const staticRoutes = ["", "/about", "/work", "/blog", "/contact", "/holdyourhorses", "/holdyourhorses/age", "/holdyourhorses/privacy", "/holdyourhorses/terms"].map(
     (path) => ({
       url: `${BASE}${path}`,
       lastModified: new Date(),

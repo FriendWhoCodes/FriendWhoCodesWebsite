@@ -17,9 +17,10 @@ export const metadata: Metadata = {
 
 export default function HoldYourHorsesTermsPage() {
   return (
-    <main className="max-w-3xl mx-auto px-6 py-16">
+    <article className="max-w-3xl mx-auto px-6 py-10">
+      <HyhNav current="/terms" />
       <H1>Hold Your Horses: Terms of Use</H1>
-      <P>Last updated: 21 November 2026</P>
+      <P>Last updated: 12 December 2026</P>
       <P>
         These terms cover your use of Hold Your Horses (&ldquo;the game&rdquo;), offered by Friend Who Codes
         (&ldquo;we&rdquo;) on Google Play and the App Store. By installing or playing the game you agree to them. If you
@@ -87,12 +88,10 @@ export default function HoldYourHorsesTermsPage() {
       <H2>Contact</H2>
       <P>
         Questions about these terms:{" "}
-        <a className="underline" href="mailto:hunkwhocodes@gmail.com">
-          hunkwhocodes@gmail.com
+        <a className="underline" href="mailto:support@friendwhocodes.com">
+          support@friendwhocodes.com
         </a>
       </P>
-
-      <HyhNav />
-    </main>
+    </article>
   );
 }

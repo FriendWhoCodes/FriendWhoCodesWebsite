@@ -29,11 +29,12 @@ function P({ children }: { children: React.ReactNode }) {
 
 export default function HoldYourHorsesPrivacyPage() {
   return (
-    <main className="max-w-3xl mx-auto px-6 py-16">
+    <article className="max-w-3xl mx-auto px-6 py-10">
+      <HyhNav current="/privacy" />
       <h1 className="font-display text-3xl md:text-4xl font-medium tracking-tight mt-10 mb-4">
         Hold Your Horses: Privacy Policy
       </h1>
-      <P>Last updated: 10 December 2026</P>
+      <P>Last updated: 13 December 2026</P>
 
       <P>
         Hold Your Horses is a game published by Friend Who Codes (&ldquo;we&rdquo;). This policy covers the Android and
@@ -92,13 +93,13 @@ export default function HoldYourHorsesPrivacyPage() {
       <P>
         The game sells Carrot packs, &quot;No ads&quot; and &quot;Pro&quot; as in-app purchases. You spend Carrots in
         the game on helpers (power-ups) and Streak Freezes. Purchases go through Google Play Billing on Android and
-        through the App Store on iPhone. Google or Apple processes the payment; the game only receives a purchase
+        through the App Store on iPhone. Google or Apple processes the payment. The game receives a purchase
         confirmation (a purchase token on Android, a transaction ID on iPhone), which it uses to unlock or credit what
         you bought. We never see your payment details and we do not keep a list of buyers. On iPhone, &quot;Restore
         purchases&quot; asks the App Store for your past purchases.
       </P>
       <P>
-        Before a real-money purchase the game shows a short adult check (a multiplication question). It stores nothing.
+        Your store account and family settings determine when a purchase needs verification or approval.
       </P>
 
       <H2>Leaderboards and achievements</H2>
@@ -125,19 +126,17 @@ export default function HoldYourHorsesPrivacyPage() {
       <H2>Children</H2>
       <P>
         The game is meant for players aged 13 and over and is not directed at children. We do not knowingly collect
-        personal information from children, and the adult check before purchases helps keep young players from buying
-        by accident.
+        personal information from children. Our <a className="underline" href="/holdyourhorses/age">age guide</a> explains what
+        players will see in the game.
       </P>
 
       <H2>Contact</H2>
       <P>
         Questions about this policy:{" "}
-        <a className="underline" href="mailto:hunkwhocodes@gmail.com">
-          hunkwhocodes@gmail.com
+        <a className="underline" href="mailto:support@friendwhocodes.com">
+          support@friendwhocodes.com
         </a>
       </P>
-
-      <HyhNav />
-    </main>
+    </article>
   );
 }
