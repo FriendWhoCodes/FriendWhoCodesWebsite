@@ -1,9 +1,10 @@
 import { ProjectCard } from "@/components/ProjectCard";
+import { GameFeature } from "@/components/GameFeature";
 
 export const metadata = {
   title: "Work",
   description:
-    "Systems shipped professionally at Atlan, Confluent and Sumo Logic, plus products built and shipped independently.",
+    "Play Hold Your Horses on Android, explore my personal projects and see the systems I built at Atlan, Confluent and Sumo Logic.",
 };
 
 const professional = [
@@ -81,11 +82,13 @@ function Section({
   items,
   reveal,
   extra,
+  featured,
 }: {
   kicker: string;
   items: WorkItem[];
   reveal: string;
   extra?: React.ReactNode;
+  featured?: React.ReactNode;
 }) {
   return (
     <div data-reveal={reveal} className="mb-16">
@@ -94,8 +97,9 @@ function Section({
         {extra}
       </div>
       <div className="border-t border-line">
+        {featured}
         {items.map((project, i) => (
-          <ProjectCard key={project.title} {...project} index={i} />
+          <ProjectCard key={project.title} {...project} index={featured ? i + 1 : i} />
         ))}
       </div>
     </div>
@@ -117,11 +121,11 @@ export default function WorkPage() {
           — and the products I design, build and ship on my own.
         </p>
 
-        <Section kicker="Professional systems" items={professional} reveal="3" />
         <Section
-          kicker="Products — live"
+          kicker="Personal projects"
           items={products}
-          reveal="4"
+          reveal="3"
+          featured={<GameFeature />}
           extra={
             <a
               href="https://play.google.com/store/apps/dev?id=4655226390591902671"
@@ -133,6 +137,7 @@ export default function WorkPage() {
             </a>
           }
         />
+        <Section kicker="Professional systems" items={professional} reveal="4" />
         <Section kicker="In the works" items={pipeline} reveal="5" />
       </div>
     </section>

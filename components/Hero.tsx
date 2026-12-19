@@ -1,5 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
+import { game } from "@/lib/holdYourHorses";
 import { DotField } from "./DotField";
 import { Magnetic } from "./fx/Magnetic";
 
@@ -92,10 +94,14 @@ export function Hero() {
           </Link>
         </div>
 
-        <p className="rise rise-5 mt-14 flex items-center gap-2.5 font-mono text-xs text-muted">
-          <span className="dot-live inline-block w-2 h-2 rounded-full bg-live" />
-          Now: AI SRE agents at Atlan · Focus Empire after hours
-        </p>
+        <Link href={game.path} className="rise rise-5 group mt-10 inline-flex items-center gap-3">
+          <Image src="/hold-your-horses-icon.png" alt="" unoptimized width={48} height={48} className="rounded-xl" />
+          <span>
+            <span className="block font-mono text-[10px] uppercase tracking-[0.16em] text-muted">Now on Google Play</span>
+            <span className="font-display text-xl font-medium group-hover:text-accent">{game.title}</span>
+          </span>
+          <ArrowRight aria-hidden size={18} className="text-accent transition-transform group-hover:translate-x-1" />
+        </Link>
       </div>
 
       {/* Tech marquee */}

@@ -2,29 +2,22 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { H2, H3, P, HyhNav } from "@/components/HyhParts";
+import { game } from "@/lib/holdYourHorses";
 
-const title = "Hold Your Horses";
-const tagline = "Out in seconds. Play for ages.";
+const { title, tagline, artwork, playUrl } = game;
 const description =
   `${tagline} Hold one horse per finger, race through 100 levels or challenge a friend on one phone.`;
-const playUrl = "https://play.google.com/store/apps/details?id=com.friendwhocodes.holdyourhorses";
-const artwork = {
-  url: "/hold-your-horses-play.jpg",
-  width: 1200,
-  height: 800,
-  alt: "A fingertip holds a runaway chestnut horse on a sunny racetrack.",
-};
 
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: "/holdyourhorses" },
+  alternates: { canonical: game.path },
   openGraph: {
     title,
     description,
     type: "website",
     siteName: "FriendWhoCodes",
-    url: "/holdyourhorses",
+    url: game.path,
     images: [{ ...artwork, type: "image/jpeg" }],
   },
   twitter: {

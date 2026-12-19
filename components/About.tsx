@@ -1,4 +1,6 @@
 import { ArrowUpRight, FileDown } from "lucide-react";
+import Link from "next/link";
+import { game } from "@/lib/holdYourHorses";
 
 const facts = [
   { label: "Role", value: "Senior Software Engineer 2 · Atlan" },
@@ -57,9 +59,10 @@ export function About() {
               chaos-testing framework that won a company hackathon.
             </p>
             <p className="text-muted text-lg leading-relaxed">
-              After hours I design, build and ship my own products — a goal
-              tracker, Android apps, and whatever else earns its place. The
-              open half lives at{" "}
+              After hours I make games and apps. My latest release is{" "}
+              <Link className="text-accent underline underline-offset-4" href={game.path}>{game.title}</Link>,
+              a game you can play with a friend on one Android phone. I also
+              built AstroFacts and a goal tracker. My open source work lives at{" "}
               <a
                 href="https://github.com/FriendWhoCodes"
                 target="_blank"

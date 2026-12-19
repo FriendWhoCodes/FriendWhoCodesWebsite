@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { ProjectCard } from "./ProjectCard";
+import { GameFeature } from "./GameFeature";
 
 const featuredProjects = [
   {
@@ -54,8 +55,9 @@ export function FeaturedProjects() {
         </div>
 
         <div data-reveal="2" className="border-t border-line">
+          <GameFeature />
           {featuredProjects.map((project, i) => (
-            <ProjectCard key={project.title} {...project} index={i} />
+            <ProjectCard key={project.title} {...project} index={i + 1} />
           ))}
         </div>
 
