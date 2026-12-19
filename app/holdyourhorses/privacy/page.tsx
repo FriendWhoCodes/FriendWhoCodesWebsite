@@ -34,21 +34,39 @@ export default function HoldYourHorsesPrivacyPage() {
       <h1 className="font-display text-3xl md:text-4xl font-medium tracking-tight mt-10 mb-4">
         Hold Your Horses: Privacy Policy
       </h1>
-      <P>Last updated: 13 December 2026</P>
+      <P>Last updated: 20 December 2026</P>
 
       <P>
         Hold Your Horses is a game published by Friend Who Codes (&ldquo;we&rdquo;). This policy covers the Android and
-        iPhone versions of the game (version 1.7.0) and explains what data the game handles.
+        iPhone versions of the game and the Friend Who Codes website.
       </P>
 
       <H2>What stays on your phone</H2>
       <P>
         Your best times (overall and in each world), your Race stars, your play counts, the horses in your stable, your
         sound setting, your Carrots (the in-game currency), the helpers and Streak Freezes you own, and the record of
-        what you have bought are stored only on your device. We don&apos;t have accounts, we don&apos;t run servers for
-        the game, and the game has no analytics or crash-reporting tool of its own, so we never receive this data. The
-        exceptions are what you choose to send to Google Play Games (Android) or Apple Game Center (iPhone), described
-        below. The game does not ask for your location.
+        what you have bought stay on your device. You can choose to share scores with Google Play Games or Apple
+        Game Center as explained below. The game does not ask for your location or require a game account.
+      </P>
+
+      <H2>Optional game statistics</H2>
+      <P>
+        Version 1.7.0 has no game analytics of its own. In versions that offer play statistics, sharing starts
+        only if you say yes. You can stop sharing in Settings and keep playing. We count sessions, time spent
+        playing, screens visited or left, game modes, tutorial progress and level attempts, completions and exits.
+        The game remembers days on your phone to count first visits and next-day returns. Turning sharing off
+        clears this local measurement history. Your scores, purchase details and player names stay out of these reports.
+      </P>
+      <H2>Website statistics</H2>
+      <P>
+        We count page views, visible time and clicks to the game and stores, including automatic Play redirects.
+        We respect Do Not Track and Global Privacy Control. If you allow return counting in the footer, your browser
+        stores the first and latest visit days locally. You can turn it off there to remove those dates.
+      </P>
+      <P>
+        Both reports use daily totals on our server, kept for up to 365 reporting days. The reports contain no IP
+        addresses, cookies, device identifiers or individual histories. An IP address is necessary to deliver requests
+        and may appear in separate hosting logs. We cannot identify or remove a single contribution from these totals.
       </P>
 
       <H2>Backups on Android</H2>

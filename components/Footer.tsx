@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ReturnChoice } from "./SiteMetrics";
 import { Github, Linkedin, Mail, Twitter, Instagram, Facebook, Youtube, ArrowUpRight } from "lucide-react";
 
 const socialLinks = [
@@ -38,6 +39,10 @@ export function Footer() {
           <Link href="/holdyourhorses" className="text-sm underline underline-offset-4 hover:text-accent">
             Hold Your Horses
           </Link>
+          <div className="flex flex-wrap justify-center gap-3 text-xs text-muted">
+            <Link href="/holdyourhorses/privacy" className="underline underline-offset-4">Privacy</Link>
+            <ReturnChoice />
+          </div>
           <div className="flex items-center gap-4">
             {socialLinks.map(({ href, icon: Icon, label }) => (
               <a
