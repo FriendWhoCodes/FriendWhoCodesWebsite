@@ -15,7 +15,7 @@ function valid(platform: string, event: string, bucket: string, amount: number) 
     return /^(view|leave|google|apple|redirect|open_game)$/.test(event) && amount === 1;
   }
   if (event === "view" || event === "background") return screen.test(bucket) && amount === 1;
-  if (event === "session" || event === "tutorial_done") return bucket === "all" && amount === 1;
+  if (/^(session|tutorial_(held|flicked|done|skip))$/.test(event)) return bucket === "all" && amount === 1;
   if (!run.test(bucket)) return false;
   if (event === "play") return amount <= 300000;
   if (event === "clear" || event === "fail") return bucket.startsWith("race_") && amount === 1;

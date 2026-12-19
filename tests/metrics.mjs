@@ -13,6 +13,7 @@ test("accept only predefined buckets and valid counts", () => {
   for (const body of ["web|google.game=1","web|redirect.play=1","web|apple.home=1",
     "ios|first.all=1,active.all=1,session.all=1,view.menu=1","android|d1.all=1,session.all=1,view.settings=1",
     "android|clear.race_100=1","ios|play.tutorial=30000","android|quit.duel=1",
+    "android|tutorial_held.all=1,tutorial_flicked.all=1,tutorial_done.all=1","ios|tutorial_skip.all=1",
     "web|visible.game=234,leave.game=1","ios|background.playing=1"]) assert.ok(parseMetrics(body), body);
   for (const body of ["web|view.alok=1", "ios|user.name=1","web|view.game=2", "ios|clear.race_101=1",
     "android|active.all=1,active.all=1","web|visible.home=-5", "ios|play.daily=300001",
