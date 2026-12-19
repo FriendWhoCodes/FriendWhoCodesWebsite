@@ -1,31 +1,64 @@
 import type { Metadata } from "next";
-import { H1, H2, H3, P, HyhNav } from "@/components/HyhParts";
+import Image from "next/image";
+import { ArrowUpRight } from "lucide-react";
+import { H2, H3, P, HyhNav } from "@/components/HyhParts";
 
+const title = "Hold Your Horses";
+const tagline = "Out in seconds. Play for ages.";
 const description =
-  "Hold Your Horses is a multitouch party game: horses try to bolt and you hold them down with your fingers. Game info and support.";
+  `${tagline} Hold one horse per finger, race through 100 levels or challenge a friend on one phone.`;
+const playUrl = "https://play.google.com/store/apps/details?id=com.friendwhocodes.holdyourhorses";
+const artwork = {
+  url: "/hold-your-horses-play.jpg",
+  width: 1200,
+  height: 800,
+  alt: "A fingertip holds a runaway chestnut horse on a sunny racetrack.",
+};
 
 export const metadata: Metadata = {
-  title: "Hold Your Horses: Game and Support",
+  title,
   description,
   alternates: { canonical: "/holdyourhorses" },
   openGraph: {
-    title: "Hold Your Horses: Game and Support | Friend Who Codes",
+    title,
     description,
+    type: "website",
+    siteName: "FriendWhoCodes",
     url: "/holdyourhorses",
+    images: [{ ...artwork, type: "image/jpeg" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: [artwork],
   },
 };
 
 export default function HoldYourHorsesPage() {
   return (
-    <article className="max-w-3xl mx-auto px-6 py-10">
+    <article className="max-w-3xl mx-auto px-5 sm:px-6 py-6 sm:py-10">
       <HyhNav current="" />
-      <H1>Hold Your Horses</H1>
+      <div className="my-6 overflow-hidden rounded-2xl bg-[#101937] text-white">
+        <Image src={artwork.url} width={artwork.width} height={artwork.height}
+          alt={artwork.alt} className="w-full aspect-[2/1] object-cover" unoptimized preload />
+        <div className="flex flex-wrap items-center justify-between gap-4 p-5 sm:p-7">
+          <div>
+            <h1 className="font-display text-3xl sm:text-4xl font-bold tracking-tight">{title}</h1>
+            <p className="mt-1 text-lg">{tagline}</p>
+          </div>
+          <a className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ffda32] px-5 py-3 text-base font-bold text-[#101937] hover:bg-yellow-200 focus-visible:outline-2 focus-visible:outline-offset-4 max-sm:w-full"
+            href={playUrl}>
+            Get it on Google Play <ArrowUpRight size={20} aria-hidden="true" />
+          </a>
+        </div>
+      </div>
       <P>
-        Hold Your Horses is a multitouch party game. The horses are all trying to bolt, and you hold them down with
-        your fingers. Put a finger on every horse and don&rsquo;t let one get away. You only have so many fingers.
+        Put a finger on each horse to stop it from bolting. More horses keep showing up.
+        You only have so many fingers.
       </P>
       <P>
-        Coming soon to Google Play and the App Store. Recommended for ages <strong>13 and up</strong>.
+        Free on Android with ads and optional purchases. Recommended for ages <strong>13 and up</strong>.
         {" "}Read the <a className="underline underline-offset-4" href="/holdyourhorses/age">age guide</a> for
         details about the game, ads and purchases.
       </P>
